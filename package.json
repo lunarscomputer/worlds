@@ -1,16 +1,12 @@
 {
-  "name": "@ibm/plex",
+  "name": "worldly",
   "private": true,
-  "description": "The package of IBM’s typeface, IBM Plex",
+  "description": "The Worldly typeface",
   "version": "0.0.0",
-  "repository": "https://github.com/ibm/plex.git",
   "license": "OFL-1.1",
   "keywords": [
     "eyeglass-module"
   ],
-  "bugs": {
-    "url": "https://github.com/ibm/plex/issues"
-  },
   "workspaces": [
     "packages/*"
   ],
@@ -71,13 +67,11 @@
   },
   "eyeglass": {
     "exports": false,
-    "name": "ibm-plex",
+    "name": "worldly",
     "sassDir": "scss",
     "needs": "*"
   },
   "dependencies": {
-    "@carbon/ibmdotcom-services": "^2.11.1",
-    "@carbon/ibmdotcom-utilities": "^2.11.1",
     "glob": "^14.0.6",
     "minimist": "^1.2.8"
   },

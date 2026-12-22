@@ -1,0 +1,22 @@
+{
+  "name": "world-roman",
+  "description": "The World Roman typeface",
+  "version": "2.0.0",
+  "license": "OFL-1.1",
+  "files": [
+    "css",
+    "scss",
+    "fonts/complete/woff/*",
+    "fonts/complete/woff2/*",
+    "fonts/split/woff2/*"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "world-roman"
+  },
+  "scripts": {
+    "build": "cd ../ && yarn build"
+  }
+}

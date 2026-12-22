@@ -1,0 +1,21 @@
+{
+  "name": "worldly-thai-looped",
+  "description": "The Worldly Thai Looped typeface",
+  "version": "1.1.0",
+  "license": "OFL-1.1",
+  "files": [
+    "css",
+    "scss",
+    "fonts/complete/woff/*",
+    "fonts/complete/woff2/*"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "worldly-thai-looped"
+  },
+  "scripts": {
+    "build": "cd ../ && yarn build"
+  }
+}

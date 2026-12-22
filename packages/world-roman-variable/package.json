@@ -1,0 +1,16 @@
+{
+  "name": "world-roman-variable",
+  "description": "The World Roman Variable typeface",
+  "version": "2.0.0",
+  "license": "OFL-1.1",
+  "files": [
+    "fonts"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "world-roman-variable"
+  },
+  "scripts": {}
+}

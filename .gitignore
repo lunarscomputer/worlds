@@ -1,6 +1,17 @@
 node_modules
+.yarn/cache
+.yarn/install-state.gz
+.yarn/*.log
+/build/
+/exports/
+/dist/
+/cdn/
 scss
 css
+*.ttf
+*.otf
+*.woff
+*.woff2
 *.log
 package-lock.json
 .DS_Store
@@ -18,17 +29,17 @@ cdn
 /.nx
 .vscode
 
-# Source files
-# https://github.com/IBM/plex/issues/554
-/sources
-/instances
-/masters
-*.glif
-*.glyphs
-*.vfb
-*.designspace
-*.ufo
-
 # Packages
 packages/*/css
 packages/*/scss
+
+/sources/
+
+# Build outputs and generated font binaries
+/build/
+/dist/
+/cdn/
+*.ttf
+*.otf
+*.woff
+*.woff2

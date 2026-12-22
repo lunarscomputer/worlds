@@ -127,9 +127,9 @@ const creatWeightScss = (weight, family, unicodes, dir) => {
     complete: '',
     split: ''
   };
-  const fontFileName = [`IBMPlex${root.split(' ').join('')}`, weight.variant ? weight.type + weight.variant : weight.type, unicodes ? `#{$unicode-range}` : ''].filter(Boolean).join('-');
-  const localFileName = [`IBM Plex ${family.type}`, weightType !== 'Regular' && (weight.variant ? `${weightType} ${weight.variant}` : weightType)].filter(Boolean).join(' ');
-  const localPostscriptName = [`IBMPlex${family.type.split(' ').join('')}`, weightType !== 'Regular' && (weight.variant ? `-${weightType}${weight.variant}` : `-${weightType}`)].filter(Boolean).join('');
+  const fontFileName = [`${family.fontPrefix}`, weight.variant ? weight.type + weight.variant : weight.type, unicodes ? `#{$unicode-range}` : ''].filter(Boolean).join('-');
+  const localFileName = [family.name, weightType !== 'Regular' && (weight.variant ? `${weightType} ${weight.variant}` : weightType)].filter(Boolean).join(' ');
+  const localPostscriptName = [family.fontPrefix, weightType !== 'Regular' && (weight.variant ? `-${weightType}${weight.variant}` : `-${weightType}`)].filter(Boolean).join('');
   const urls = {
     woff: `#{$font-prefix}/fonts/complete/woff/${family.hinted ? 'hinted/' : ''}${fontFileName}.woff`,
     woff2Split: `#{$font-prefix}/fonts/split/woff2/${family.hinted ? 'hinted/' : ''}${fontFileName}.woff2`,

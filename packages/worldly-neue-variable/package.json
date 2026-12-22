@@ -1,0 +1,13 @@
+{
+  "name": "worldly-neue-variable",
+  "description": "Worldly Neue variable typeface",
+  "version": "1.0.0",
+  "license": "OFL-1.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "fonts"
+  ],
+  "scripts": {}
+}

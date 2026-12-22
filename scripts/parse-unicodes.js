@@ -1,10 +1,10 @@
 /**
  * `scripts/parse-unicodes.js` is used to help parse unicodes from one of the provided CSS file and output file ready to be used in unicodes folder
  *  usage: yarn unicodes -i {LANGCODE} -p /packages/{package-name}/fonts/split/woff/hinted/{css-input-filename}.css -f {output-filename}.js
- *  example: yarn unicodes -i TC -p /packages/plex-sans-tc/fonts/split/woff/hinted/IBMPlexSansTC-Bold.css -f chinesetc.js
+ *  example: yarn unicodes -i TC -p /packages/worldly-traditional-chinese/fonts/split/woff/hinted/WorldlyTraditionalChinese-Bold.css -f chinesetc.js
  *
  *  usage for base type set: yarn unicodes -p /packages/{package-name}/fonts/split/woff/{css-input-filename}.css -f {output-filename}.js
- *  example: yarn unicodes -p /packages/plex-sans-condensed/fonts/split/woff/IBMPlexSansCondensed-Bold.css -f condensed.js
+ *  example: yarn unicodes -p /packages/worldly-neue-condensed/fonts/split/woff/WorldlyNeueCondensed-Bold.css -f condensed.js
  */
 
 const fs = require('fs-extra');

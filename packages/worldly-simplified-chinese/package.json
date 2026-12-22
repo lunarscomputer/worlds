@@ -1,0 +1,22 @@
+{
+  "name": "worldly-simplified-chinese",
+  "description": "The Worldly Simplified Chinese typeface",
+  "version": "1.1.0",
+  "license": "OFL-1.1",
+  "files": [
+    "css",
+    "scss",
+    "fonts/complete/woff/hinted/*",
+    "fonts/complete/woff2/hinted/*",
+    "fonts/split/woff2/hinted/*"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "worldly-simplified-chinese"
+  },
+  "scripts": {
+    "build": "cd ../ && yarn build"
+  }
+}

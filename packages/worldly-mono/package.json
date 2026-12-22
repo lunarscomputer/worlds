@@ -1,0 +1,22 @@
+{
+  "name": "worldly-mono",
+  "description": "The Worldly Mono typeface",
+  "version": "2.5.0",
+  "license": "OFL-1.1",
+  "files": [
+    "css",
+    "scss",
+    "fonts/complete/woff/*",
+    "fonts/complete/woff2/*",
+    "fonts/split/woff2/*"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "worldly-mono"
+  },
+  "scripts": {
+    "build": "cd ../ && yarn build"
+  }
+}

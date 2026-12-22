@@ -1,0 +1,16 @@
+{
+  "name": "worldly-mono-variable",
+  "description": "The Worldly Mono Variable typeface",
+  "version": "1.0.0",
+  "license": "OFL-1.1",
+  "files": [
+    "fonts"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "worldly-mono-variable"
+  },
+  "scripts": {}
+}

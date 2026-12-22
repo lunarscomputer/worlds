@@ -1,7 +1,6 @@
 /**
  * @license
  *
- * Copyright IBM Corp. 2021
  *
  * This source code is licensed under the Apache-2.0 license found in the
  * LICENSE file in the root directory of this source tree.
@@ -31,7 +30,7 @@ function _listPackages() {
     _LIST_PACKAGES.push({
       family, 
       path,
-      cssPath: `assets/${family}/${config.cssSrc}/ibm-${family}-all.css`
+      cssPath: `assets/${family}/${config.cssSrc}/${family}-all.css`
     });
   });
 }
@@ -40,14 +39,15 @@ function _listPackages() {
  * Transform family name map
  */
 const _transformFamilyMap = {
-  jp: "JP",
-  kr: "KR",
-  tc: "TC"
+  jp: "Japanese",
+  kr: "Korean",
+  tc: "Traditional Chinese",
+  sc: "Simplified Chinese"
 }
 
 function _transformFamilyName(family) {
 
-  return "IBM " + family.split("-").map((part) => {
+  return family.split("-").map((part) => {
 
     return _transformFamilyMap[part] ? _transformFamilyMap[part] : part.charAt(0).toUpperCase() + part.slice(1);
 

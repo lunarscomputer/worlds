@@ -1,0 +1,22 @@
+{
+  "name": "worldly-japanese",
+  "description": "The Worldly Japanese typeface",
+  "version": "3.0.0",
+  "license": "OFL-1.1",
+  "files": [
+    "css",
+    "scss",
+    "fonts/complete/woff/hinted/*",
+    "fonts/complete/woff2/hinted/*",
+    "fonts/split/woff2/hinted/*"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "config": {
+    "family": "worldly-japanese"
+  },
+  "scripts": {
+    "build": "cd ../ && yarn build"
+  }
+}

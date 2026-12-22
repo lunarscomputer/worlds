@@ -74,13 +74,13 @@ const writeFiles = () => {
 
     //fs.copySync(`packages/${name}/fonts`, `${OUTPUT_DIRECTORY}/Web/${name}/fonts`);
 
-    fs.ensureDirSync(`${OUTPUT_DIRECTORY}/ibm-${name}`);
+    fs.ensureDirSync(`${OUTPUT_DIRECTORY}/${name}`);
 
-    fs.copySync(`packages/${name}/fonts`, `${OUTPUT_DIRECTORY}/ibm-${name}/fonts`);
+    fs.copySync(`packages/${name}/fonts`, `${OUTPUT_DIRECTORY}/${name}/fonts`);
 
-    fs.copySync(`packages/${name}/css`, `${OUTPUT_DIRECTORY}/ibm-${name}/css`);
-    fs.copySync(`packages/${name}/scss`, `${OUTPUT_DIRECTORY}/ibm-${name}/scss`);
-    fs.copySync('LICENSE.txt', `${OUTPUT_DIRECTORY}/ibm-${name}/LICENSE.txt`);
+    fs.copySync(`packages/${name}/css`, `${OUTPUT_DIRECTORY}/${name}/css`);
+    fs.copySync(`packages/${name}/scss`, `${OUTPUT_DIRECTORY}/${name}/scss`);
+    fs.copySync('LICENSE.txt', `${OUTPUT_DIRECTORY}/${name}/LICENSE.txt`);
     //fs.copySync('CHANGELOG.md', `${OUTPUT_DIRECTORY}/${name}/CHANGELOG.md`);
 
   });
