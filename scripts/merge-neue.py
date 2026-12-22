@@ -46,8 +46,10 @@ def merge_ot(base_font, src_font, tag):
             _off(new_script.DefaultLangSys)
             for lr in new_script.LangSysRecord:
                 _off(lr.LangSys)
-            base.ScriptList.ScriptRecord.append(
-                type(srec)(ScriptTag=stag, Script=new_script))
+            rec = type(srec)()
+            rec.ScriptTag = stag
+            rec.Script = new_script
+            base.ScriptList.ScriptRecord.append(rec)
             base_scripts[stag] = new_script
         else:
             bscript = base_scripts[stag]
@@ -69,6 +71,7 @@ def merge_ot(base_font, src_font, tag):
 
 def merge_fonts(base_path, other_paths, out_path):
     base = TTFont(base_path)
+    _gvar = base["gvar"] if "gvar" in base else None  # decompile before glyphs grow
     order = list(base.getGlyphOrder())
     cmap = base.getBestCmap()
     glyf = base["glyf"]
@@ -113,6 +116,8 @@ def merge_fonts(base_path, other_paths, out_path):
             table.cmap = dict(cmap)
     base.setGlyphOrder(order)
     base["maxp"].numGlyphs = len(order)
+    if _gvar is not None:
+        _gvar.glyphCount = len(order)
     base.save(out_path)
     print("saved", out_path, "glyphs", len(order), "cmap", len(cmap))
     return base
