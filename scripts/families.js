@@ -58,8 +58,8 @@ const families = [
   },
   {
     type: 'Serif',
-    name: 'World Roman',
-    packageName: 'world-roman',
+    name: 'Worldly Roman',
+    packageName: 'worldly-roman',
     hasItalic: true,
     unicodes: serifUnicodeRanges.map(({ type }) => type),
   },
